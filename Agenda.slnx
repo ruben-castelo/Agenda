@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CapaDatos/CapaDatos.csproj" />
+  <Project Path="CapaEntidades/CapaEntidades.csproj" />
+  <Project Path="CapaLogica/CapaLogica.csproj" />
+  <Project Path="DirectorioCmd/DirectorioCmd.csproj" />
+</Solution>
